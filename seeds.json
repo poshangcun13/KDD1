@@ -1,0 +1,22 @@
+{
+  "policy": "Fixed integers unrelated to calendar dates or clock time. No timestamp initialization.",
+  "split": 172903,
+  "embeddings": 351,
+  "coco": 847,
+  "wrong": 1304,
+  "folds": [
+    490,
+    8719,
+    61943
+  ],
+  "placebo": 76183,
+  "permutation": 314159,
+  "bootstrap": 67489,
+  "simulation": 39827,
+  "network": [
+    331,
+    863,
+    1193
+  ],
+  "auxiliary": 8951
+}
